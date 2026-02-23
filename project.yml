@@ -1,0 +1,24 @@
+name: Teralab
+options:
+  bundleIdPrefix: com.teralab
+targets:
+  Teralab:
+    type: application
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: Teralab/App
+      - path: Teralab/Model
+      - path: Teralab/View
+      - path: Teralab/ViewModel
+      - path: Teralab/Service
+      - path: Teralab/Core
+      - path: Teralab/Utils
+      - path: Teralab/Resources
+    settings:
+      base:
+        PRODUCT_NAME: Teralab
+        INFOPLIST_FILE: Teralab/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        DEVELOPMENT_TEAM: "" # NEEDS_USER_INPUT
+        TARGETED_DEVICE_FAMILY: "1" # iPhone only

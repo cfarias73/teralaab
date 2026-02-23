@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teralab Premium Paywall</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .mesh-gradient {
+            background: radial-gradient(circle at 50% 0%, rgba(47, 127, 51, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 100% 100%, rgba(47, 127, 51, 0.1) 0%, transparent 40%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col items-center justify-center p-6 mesh-gradient selection:bg-primary/30">
+<!-- Close Button -->
+<div class="fixed top-6 right-6">
+<button class="text-white/50 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<!-- Main Content Container -->
+<div class="w-full max-w-md flex flex-col items-center text-center">
+<!-- Header Icon -->
+<div class="mb-8 relative">
+<div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full"></div>
+<div class="relative bg-gradient-to-br from-primary to-green-900 w-24 h-24 rounded-2xl flex items-center justify-center shadow-2xl shadow-primary/20 border border-white/10">
+<span class="material-symbols-outlined text-5xl text-white">rocket_launch</span>
+</div>
+</div>
+<!-- Headline -->
+<h1 class="text-4xl font-bold tracking-tight mb-2 dark:text-white">Hazlo Profesional</h1>
+<p class="text-slate-400 text-lg mb-10 font-medium">Lleva tus análisis al siguiente nivel</p>
+<!-- Benefit List Glass Card -->
+<div class="glass-card w-full rounded-xl p-6 mb-8 text-left space-y-4">
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 p-1.5 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary font-bold text-xl">check</span>
+</div>
+<span class="text-base font-medium">Historial ilimitado</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 p-1.5 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary font-bold text-xl">check</span>
+</div>
+<span class="text-base font-medium">Análisis avanzado</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 p-1.5 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary font-bold text-xl">check</span>
+</div>
+<span class="text-base font-medium">Exportar reportes</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-primary/20 p-1.5 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary font-bold text-xl">check</span>
+</div>
+<span class="text-base font-medium">Comparación</span>
+</div>
+</div>
+<!-- Pricing Section -->
+<div class="w-full mb-8">
+<div class="glass-card rounded-xl p-6 border-2 border-primary/40 relative overflow-hidden group">
+<div class="absolute top-0 right-0 bg-primary text-[10px] uppercase font-bold px-3 py-1 rounded-bl-lg tracking-widest">Recomendado</div>
+<div class="flex flex-col items-center">
+<span class="text-slate-400 text-sm font-semibold mb-1">PLAN MENSUAL PREMIUM</span>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-bold">$9.99</span>
+<span class="text-slate-400 font-medium">/ mes</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-5 rounded-lg text-xl transition-all shadow-lg shadow-primary/25 active:scale-[0.98]">
+            Suscribirse
+        </button>
+<button class="mt-4 text-primary font-semibold text-sm hover:underline">
+            Comenzar prueba gratuita de 7 días
+        </button>
+<!-- Footer / Apple Legal -->
+<footer class="mt-12 w-full text-center space-y-4">
+<p class="text-[11px] text-slate-500 leading-relaxed px-4">
+                Suscripción auto-renovable. El pago se cargará a tu cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente a menos que se cancele al menos 24 horas antes del final del período actual. Gestiona tus suscripciones en la configuración de tu cuenta.
+            </p>
+<div class="flex justify-center gap-4 text-[11px] font-medium text-slate-400">
+<a class="hover:text-white transition-colors" href="#">Términos de servicio</a>
+<span class="text-slate-700">|</span>
+<a class="hover:text-white transition-colors" href="#">Política de privacidad</a>
+<span class="text-slate-700">|</span>
+<a class="hover:text-white transition-colors" href="#">Restaurar compras</a>
+</div>
+</footer>
+</div>
+<!-- Background Images (Placeholders) -->
+<div class="fixed inset-0 -z-10 opacity-20 pointer-events-none overflow-hidden">
+<div class="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-primary/30 blur-[120px]"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-green-900/40 blur-[100px]"></div>
+<img class="w-full h-full object-cover mix-blend-overlay" data-alt="Abstract dark green technological mesh pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5O_z5PcRrW0NnfP1DVgK6UDLybrSvb18-1E2kIjBbVb0zEmxSTB2HHIt-kxfen2GYv7qHsF825WNtJym_0SaaL80dul510Kmgtj25k19R8Wp7WBHhZy35eGZT13VfUf4KuKckrp3qI4dXL8HrVcaJjctrblkuxR_bomGQiV6rMOorAPHmt3JkHTCBTUrpwqBTL8Dy8pJX7eHDAqsbSNlpstUmNes01ilXZqgmPYqIFZCUUtCzLSKuOdAfV65Pu50nIjC-Ua4Pk3E"/>
+</div>
+</body></html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Teralab - Image Selection</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white min-h-screen flex flex-col">
+<!-- Header Navigation -->
+<header class="flex items-center justify-between px-6 py-5 bg-background-light/50 dark:bg-background-dark/50 backdrop-blur-md sticky top-0 z-50 border-b border-primary/10">
+<button class="flex items-center justify-center size-10 rounded-full bg-primary/10 hover:bg-primary/20 transition-colors text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="text-lg font-bold tracking-tight text-white">Teralab Analysis</h1>
+<span class="text-[10px] uppercase tracking-[0.2em] text-primary font-bold">Lab-Grade Precision</span>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full bg-primary/10 hover:bg-primary/20 transition-colors text-primary">
+<span class="material-symbols-outlined">info</span>
+</button>
+</header>
+<main class="flex-1 flex flex-col px-6 py-8 max-w-md mx-auto w-full gap-8">
+<!-- Glassmorphic Image Preview Area -->
+<section class="relative group">
+<div class="absolute -inset-0.5 bg-gradient-to-tr from-primary/30 to-transparent rounded-xl blur-lg opacity-30 group-hover:opacity-50 transition-opacity"></div>
+<div class="relative aspect-[4/5] w-full rounded-xl border border-white/10 bg-white/5 backdrop-blur-xl flex flex-col items-center justify-center overflow-hidden shadow-2xl">
+<!-- Abstract Technical Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" data-alt="Technical grid pattern for medical laboratory interface" style="background-image: radial-gradient(circle at 2px 2px, #2f7f33 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="flex flex-col items-center gap-4 px-8 text-center">
+<div class="size-20 rounded-full bg-primary/20 flex items-center justify-center mb-2 relative">
+<span class="material-symbols-outlined text-4xl text-primary animate-pulse">biotech</span>
+<div class="absolute inset-0 rounded-full border border-primary/40 scale-125 opacity-20"></div>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-1">Vista previa</h3>
+<p class="text-sm text-white/50 leading-relaxed">
+                            El análisis de la muestra aparecerá aquí tras la captura
+                        </p>
+</div>
+<div class="mt-4 flex items-center gap-2 text-[10px] font-bold text-primary/80 tracking-widest uppercase py-1 px-3 border border-primary/20 rounded-full bg-primary/5">
+<span class="size-1.5 rounded-full bg-primary animate-ping"></span>
+                        Esperando Entrada
+                    </div>
+</div>
+</div>
+</section>
+<!-- Action Section -->
+<section class="flex flex-col gap-4">
+<div class="flex flex-col gap-2 mb-2">
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary/80 px-1">Entrada de Datos</h4>
+</div>
+<!-- Main Button 1: Take Photo -->
+<button class="group relative flex flex-col items-start gap-1 p-5 w-full bg-primary rounded-xl overflow-hidden transition-all hover:scale-[1.02] active:scale-95 shadow-[0_10px_30px_-10px_rgba(47,127,51,0.5)]">
+<div class="flex items-center justify-between w-full mb-1">
+<span class="material-symbols-outlined text-3xl text-white">photo_camera</span>
+<span class="material-symbols-outlined text-white/40 group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<span class="text-lg font-bold text-white">Tomar foto</span>
+<span class="text-xs text-white/70">Usar cámara de alta resolución</span>
+</button>
+<!-- Main Button 2: Gallery -->
+<button class="group relative flex flex-col items-start gap-1 p-5 w-full bg-white/5 border border-white/10 backdrop-blur-lg rounded-xl overflow-hidden transition-all hover:bg-white/10 hover:border-primary/50 active:scale-95">
+<div class="flex items-center justify-between w-full mb-1">
+<span class="material-symbols-outlined text-3xl text-primary">image</span>
+<span class="material-symbols-outlined text-white/20 group-hover:translate-x-1 transition-transform">chevron_right</span>
+</div>
+<span class="text-lg font-bold text-white">Cargar desde galería</span>
+<span class="text-xs text-white/50">Seleccionar imagen existente</span>
+</button>
+</section>
+<!-- Compliance & Footer -->
+<footer class="mt-auto pt-8 pb-4 flex flex-col items-center gap-4">
+<div class="flex items-center gap-6">
+<div class="flex flex-col items-center opacity-40">
+<span class="material-symbols-outlined text-xl">verified_user</span>
+<span class="text-[8px] uppercase font-bold mt-1">Secure</span>
+</div>
+<div class="flex flex-col items-center opacity-40">
+<span class="material-symbols-outlined text-xl">auto_awesome</span>
+<span class="text-[8px] uppercase font-bold mt-1">AI Powered</span>
+</div>
+<div class="flex flex-col items-center opacity-40">
+<span class="material-symbols-outlined text-xl">cloud_done</span>
+<span class="text-[8px] uppercase font-bold mt-1">Cloud Sync</span>
+</div>
+</div>
+<p class="text-[10px] text-white/30 text-center uppercase tracking-[0.2em]">
+                Powered by Teralab Intelligence System v2.4
+            </p>
+</footer>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="sticky bottom-0 w-full border-t border-white/5 backdrop-blur-xl px-6 pb-8 pt-3 flex justify-around items-center z-50 bg-white/5">
+<a class="flex flex-col items-center gap-1 text-white/40 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white/40 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">history</span>
+<span class="text-[10px] font-medium">History</span>
+</a>
+<a class="relative flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl fill-1">biotech</span>
+<span class="text-[10px] font-medium">Labs</span>
+<span class="absolute -top-1 -right-1 size-1.5 bg-primary rounded-full"></span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white/40 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teralab | History PRO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(47, 127, 51, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .swipe-reveal {
+            background: linear-gradient(90deg, transparent 50%, #7f2f2f 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/20">
+<div class="flex items-center justify-between px-4 py-4">
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<div>
+<h1 class="text-xl font-bold tracking-tight">Analysis History</h1>
+<div class="flex items-center gap-1.5">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">Pro Account</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">tune</span>
+</button>
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="flex px-4 gap-6 overflow-x-auto no-scrollbar border-t border-primary/10">
+<a class="py-3 border-b-2 border-primary text-primary text-sm font-bold whitespace-nowrap" href="#">All Samples</a>
+<a class="py-3 border-b-2 border-transparent text-slate-500 text-sm font-medium whitespace-nowrap" href="#">Critical</a>
+<a class="py-3 border-b-2 border-transparent text-slate-500 text-sm font-medium whitespace-nowrap" href="#">Silt Loam</a>
+<a class="py-3 border-b-2 border-transparent text-slate-500 text-sm font-medium whitespace-nowrap" href="#">Clay</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto p-4 space-y-3">
+<!-- Swipe to delete demo card (Revealed State) -->
+<div class="relative group overflow-hidden rounded-xl">
+<!-- Reveal Layer -->
+<div class="absolute inset-0 flex items-center justify-end px-6 swipe-reveal text-white">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined">delete</span>
+<span class="text-[10px] font-bold uppercase">Delete</span>
+</div>
+</div>
+<!-- Main Card (Translated for Swipe effect) -->
+<div class="relative glass-card p-3 rounded-xl flex items-center gap-4 -translate-x-16 transition-transform">
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-lg overflow-hidden border border-white/10">
+<img class="w-full h-full object-cover" data-alt="Microscopic view of organic soil texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD63qFmwWdx-icNl9BYuoqCjjBnam3PyUcOo3Byk3Ebfqz7bE7GuX2as2DT-GojxPRaWpxqweIml9ZvESYeBYnfg9nlZmBAx9oJDAcdN9Z8WPYPABZouqUUlClCSa9CYUAdVhWsg0N1oStzb8C64Fo5mCUyx6xbKzRBvZdJOKSeAWenpxzj7yrgfCMThjWW1DGsJ9ddwJ1CvYYLjbrfTBuCpuBmEtBUwXsfWwCnJrG9k54MnMk6wkS76sgxwGnpGR_EEfLQZ_dzcfY"/>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="font-bold text-sm truncate">Sample 082: Silt Loam</h3>
+<span class="material-symbols-outlined text-[10px] text-slate-500">chevron_right</span>
+</div>
+<p class="text-[11px] text-slate-400 font-medium">Oct 24, 2023 • 14:30</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-tighter">Healthy</span>
+<span class="text-[10px] text-slate-500 italic">PH: 6.8</span>
+</div>
+</div>
+<div class="shrink-0 pl-2">
+<div class="w-3 h-3 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.5)]"></div>
+</div>
+</div>
+</div>
+<!-- Standard Card (Critical) -->
+<div class="glass-card p-3 rounded-xl flex items-center gap-4 hover:bg-white/5 transition-colors cursor-pointer">
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-lg overflow-hidden border border-white/10">
+<img class="w-full h-full object-cover" data-alt="Dry cracked clay soil sample close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuC8_BgAK8sHKJYjt-__NP4cV9dr460YulH3r3na6iAx8VuykbyvStTdNRwrsI3vkgwUGtEpY0Mu0GBEzZFJwy8bdehk99vxLuEpjerihilZq-DDliXFvneDfo6ymA7qdCG9LQ8UnJQKFQpGscQ9IlS8HrQRbhHkHS4pmYqRJUxMqiQ4-cVhe3a-G41mYWga5YoTRg_7whepTkAhn-YrD7ADMf4pzYewSaiYyHT7js4lpuZZqPXac_5c24GfkF6VDe3PeW3nttEWQ"/>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="font-bold text-sm truncate">Sample 081: Heavy Clay</h3>
+<span class="material-symbols-outlined text-[10px] text-slate-500">chevron_right</span>
+</div>
+<p class="text-[11px] text-slate-400 font-medium">Oct 22, 2023 • 09:15</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-red-500/20 text-red-500 text-[10px] font-bold uppercase tracking-tighter">Nitrogen Deficient</span>
+</div>
+</div>
+<div class="shrink-0 pl-2">
+<div class="w-3 h-3 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.5)]"></div>
+</div>
+</div>
+<!-- Standard Card (Warning) -->
+<div class="glass-card p-3 rounded-xl flex items-center gap-4 hover:bg-white/5 transition-colors cursor-pointer">
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-lg overflow-hidden border border-white/10">
+<img class="w-full h-full object-cover" data-alt="Golden sandy soil background pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwIOnn-GleA75r0tZXoaijKCQ2coSlbfhWIHF-bWqz-fBXWExUdGoVc11OGAaRJUFQ-cfBhpEuLQr6bS4ttiSkGERQWOJ_MYPq977Hf_KEvbfCj_ipnXuIhwHYySznPYq5_-YQi09YEWROn07OEUd13e98ne9H3eSFct16_ylfIgZbJYQcMgJE9fFghFRIjMMagSdIgCK-GcFm4p4GLBSynVSba4W8NS3NncCEfO7r0k896RXqLIWwZg68IcHdWFR2xM_PvV-YSJ8"/>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<h3 class="font-bold text-sm truncate">Sample 080: Sandy Soil</h3>
+<span class="material-symbols-outlined text-[10px] text-slate-500">chevron_right</span>
+</div>
+<p class="text-[11px] text-slate-400 font-medium">Oct 15, 2023 • 11:20</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-yellow-500/20 text-yellow-500 text-[10px] font-bold uppercase tracking-tighter">Low Moisture</span>
+</div>
+</div>
+<div class="shrink-0 pl-2">
+<div class="w-3 h-3 rounded-full bg-yellow-500 shadow-[0_0_8px_rgba(234,179,8,0.5)]"></div>
+</div>
+</div>
+<!-- More Items for scroll feel -->
+<div class="glass-card p-3 rounded-xl flex items-center gap-4 opacity-70 cursor-pointer">
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-lg overflow-hidden border border-white/10 bg-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500">image_not_supported</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-bold text-sm truncate">Sample 079: Loamy Mix</h3>
+<p class="text-[11px] text-slate-400 font-medium">Oct 12, 2023 • 16:45</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-tighter">Balanced</span>
+</div>
+</div>
+<div class="shrink-0 pl-2">
+<div class="w-3 h-3 rounded-full bg-emerald-500/40"></div>
+</div>
+</div>
+<div class="glass-card p-3 rounded-xl flex items-center gap-4 opacity-60 cursor-pointer">
+<div class="relative shrink-0">
+<div class="w-14 h-14 rounded-lg overflow-hidden border border-white/10 bg-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500">image_not_supported</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-bold text-sm truncate">Sample 078: Peat Moss</h3>
+<p class="text-[11px] text-slate-400 font-medium">Oct 10, 2023 • 08:00</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-bold uppercase tracking-tighter">Optimal</span>
+</div>
+</div>
+<div class="shrink-0 pl-2">
+<div class="w-3 h-3 rounded-full bg-emerald-500/40"></div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/90 backdrop-blur-xl border-t border-white/10 px-6 py-3 z-50"><div class="flex justify-between items-center max-w-lg mx-auto">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="p-1.5 rounded-xl transition-all duration-300 group-hover:bg-primary/10">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">home</span>
+</div>
+<span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 group-hover:text-primary transition-colors">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="p-1.5 rounded-xl bg-primary/10 text-primary shadow-[0_0_12px_rgba(47,127,51,0.2)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">history</span>
+</div>
+<span class="text-[9px] font-bold uppercase tracking-wider text-primary">History</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="p-1.5 rounded-xl transition-all duration-300 group-hover:bg-primary/10">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">science</span>
+</div>
+<span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 group-hover:text-primary transition-colors">Labs</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="p-1.5 rounded-xl transition-all duration-300 group-hover:bg-primary/10">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">settings</span>
+</div>
+<span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 group-hover:text-primary transition-colors">Settings</span>
+</a>
+</div></nav>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary rounded-full shadow-lg shadow-primary/30 flex items-center justify-center text-white active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined scale-125">add</span>
+</button>
+</body></html>

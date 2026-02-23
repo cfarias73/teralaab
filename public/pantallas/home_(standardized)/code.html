@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SoilSnap - Teralab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .liquid-bg {
+            background: radial-gradient(circle at 20% 30%, rgba(47, 127, 51, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 70%, rgba(47, 127, 51, 0.1) 0%, transparent 50%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white selection:bg-primary/30">
+<div class="relative flex h-screen w-full flex-col overflow-hidden liquid-bg">
+<!-- Header Section -->
+<header class="flex items-center justify-between px-6 pt-8 pb-4">
+<h1 class="text-2xl font-bold tracking-tight text-white/90">SoilSnap</h1>
+
+</header>
+<!-- Main Content Section -->
+<main class="flex flex-1 items-center justify-center px-6">
+<div class="relative w-full max-w-md">
+<!-- Decorative background glow for the card -->
+<div class="absolute -inset-4 bg-primary/10 blur-3xl rounded-full"></div>
+<!-- Main Glassmorphic Button Card -->
+<button class="glass-card group relative flex h-[80pt] w-full items-center justify-center rounded-xl shadow-2xl transition-all active:scale-95">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/20 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-3xl font-bold">add</span>
+</div>
+<span class="text-xl font-medium tracking-wide text-white/90">Nuevo análisis</span>
+</div>
+</button>
+</div>
+</main>
+<!-- Abstract Liquid Element (Bottom) -->
+<div class="pointer-events-none absolute -bottom-24 -left-24 h-96 w-96 rounded-full bg-primary/10 blur-[100px]"></div>
+<div class="pointer-events-none absolute -top-24 -right-24 h-96 w-96 rounded-full bg-primary/5 blur-[100px]"></div>
+<!-- Bottom Navigation Bar (Minimalist) -->
+<nav class="glass-card mx-6 mb-8 mt-auto flex h-16 items-center justify-around rounded-full px-4">
+<a class="flex flex-col items-center justify-center text-primary transition-colors" href="#">
+<span class="material-symbols-outlined fill-1 text-[28px]">home</span>
+<span class="mt-0.5 text-[10px] font-bold uppercase tracking-widest">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/70 transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">history</span>
+<span class="mt-0.5 text-[10px] font-medium uppercase tracking-widest">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/70 transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">science</span>
+<span class="mt-0.5 text-[10px] font-medium uppercase tracking-widest">Labs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/40 hover:text-white/70 transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">settings</span>
+<span class="mt-0.5 text-[10px] font-medium uppercase tracking-widest">Settings</span>
+</a>
+</nav>
+</div>
+<!-- Background texture simulation overlay -->
+<div class="pointer-events-none fixed inset-0 z-50 opacity-[0.03]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2iV37He1vtArsjqOyip8IxWlp6KlR1Jpf3gktIYtxBWCgfmBeCfeOWGxuv-Z9DvA6GDG7A2NDkV4sI6TyjxoJIUmkinfRM9oeT33JSHS5p7DhxRJaFQaG7v1XBowmYeV5I27eU8oc6JScOFhZ3_VFNq0ijSKyKSTan9zTKjD3r6jI9g0g5-gOIYycJX76AftMVgXm3Yf8MgSRHNlyD-rRTC__nMCq4k1tjNGAjQE-vVjJQD9p29W9C2tipp2jcEV5L-yCoCcO3XE');"></div>
+</body></html>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Teralab</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="start_analysis">Start New Analysis</string>
+    <string name="history_title">History</string>
+    <string name="settings_title">Settings</string>
+    <string name="analyze_soil">Analyze Soil Health</string>
+    <string name="results_title">Analysis Results</string>
+</resources>

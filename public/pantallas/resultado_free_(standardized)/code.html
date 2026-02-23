@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teralab - Diagnóstico Express</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#0a0f0a",
+                        "glass": "rgba(255, 255, 255, 0.05)",
+                        "glass-border": "rgba(255, 255, 255, 0.1)",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .header-gradient {
+            background: linear-gradient(135deg, #2f7f33 0%, #1a4a1c 100%);
+        }
+        .blurred-content {
+            filter: blur(8px);
+            pointer-events: none;
+            user-select: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white min-h-screen pb-32">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 header-gradient px-6 pt-8 pb-6 rounded-b-xl shadow-lg shadow-primary/20">
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined cursor-pointer">arrow_back</span>
+<span class="material-symbols-outlined cursor-pointer">share</span>
+</div>
+<h1 class="text-3xl font-bold tracking-tight">Clase Textural</h1>
+<p class="text-white/80 font-medium">Diagnóstico Express</p>
+</header>
+<main class="px-4 py-6 space-y-8">
+<!-- Section 1: Basic Properties -->
+<section>
+<h2 class="text-sm uppercase tracking-widest text-primary font-bold mb-4 px-1">Propiedades Básicas</h2>
+<div class="grid grid-cols-3 gap-3">
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center">
+<span class="text-primary/80 text-xs font-bold mb-1">pH</span>
+<span class="text-2xl font-bold">6.5</span>
+<span class="text-[10px] text-white/40 mt-1 uppercase">Neutro</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center">
+<span class="text-primary/80 text-xs font-bold mb-1">MO</span>
+<span class="text-2xl font-bold">2.8%</span>
+<span class="text-[10px] text-white/40 mt-1 uppercase">Medio</span>
+</div>
+<div class="glass-card p-4 rounded-xl flex flex-col items-center text-center">
+<span class="text-primary/80 text-xs font-bold mb-1">PP</span>
+<span class="text-2xl font-bold italic">850</span>
+<span class="text-[10px] text-white/40 mt-1 uppercase">mm/año</span>
+</div>
+</div>
+</section>
+<!-- Section 2: Alerts -->
+<section>
+<h2 class="text-sm uppercase tracking-widest text-primary font-bold mb-4 px-1">Alertas de Suelo</h2>
+<div class="space-y-3">
+<div class="glass-card p-4 rounded-lg flex items-center gap-4">
+<div class="size-10 rounded-full bg-orange-500/20 flex items-center justify-center text-orange-500">
+<span class="material-symbols-outlined text-xl">warning</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Baja retención de agua</h4>
+<p class="text-xs text-white/50">Textura predominantemente arenosa detectada.</p>
+</div>
+</div>
+<div class="glass-card p-4 rounded-lg flex items-center gap-4 border-l-4 border-l-primary">
+<div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-xl">check_circle</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Nivel de Acidez Óptimo</h4>
+<p class="text-xs text-white/50">Ideal para la mayoría de cultivos zonales.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Advanced Analysis (Locked/Blurred) -->
+<section class="relative">
+<div class="flex items-center justify-between mb-4 px-1">
+<h2 class="text-sm uppercase tracking-widest text-white/40 font-bold">Análisis Avanzado</h2>
+<span class="material-symbols-outlined text-primary text-sm">lock</span>
+</div>
+<div class="space-y-4 relative">
+<!-- Blurred Content Mask -->
+<div class="absolute inset-0 z-10 flex flex-col items-center justify-center bg-background-dark/40 backdrop-blur-md rounded-xl border border-glass-border p-6 text-center">
+<div class="size-14 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/40 mb-4">
+<span class="material-symbols-outlined text-3xl text-white">lock_open</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Desbloquea el análisis completo</h3>
+<p class="text-sm text-white/60 mb-6">Accede a micronutrientes, CIC y recomendaciones de fertilización personalizadas.</p>
+</div>
+<!-- Actual Content (Blurred) -->
+<div class="blurred-content space-y-4">
+<div class="glass-card p-5 rounded-xl">
+<div class="flex justify-between items-end mb-4">
+<div class="h-4 w-32 bg-white/10 rounded"></div>
+<div class="h-8 w-12 bg-white/10 rounded"></div>
+</div>
+<div class="grid grid-cols-5 gap-2 items-end h-24">
+<div class="bg-primary/40 h-[60%] rounded-t-sm"></div>
+<div class="bg-primary/40 h-[80%] rounded-t-sm"></div>
+<div class="bg-primary/40 h-[40%] rounded-t-sm"></div>
+<div class="bg-primary/40 h-[90%] rounded-t-sm"></div>
+<div class="bg-primary/40 h-[50%] rounded-t-sm"></div>
+</div>
+</div>
+<div class="glass-card p-4 rounded-xl flex items-center justify-between">
+<div class="h-4 w-40 bg-white/10 rounded"></div>
+<div class="h-4 w-8 bg-white/10 rounded"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Fixed Footer Action -->
+
+<!-- Bottom Navigation Bar -->
+
+<!-- Using the structure from BottomNavBar component for actual implementation -->
+<div class="fixed bottom-0 left-0 right-0 z-[70] px-4 pb-6 pt-2 bg-background-dark/80 backdrop-blur-xl border-t border-glass-border">
+<div class="flex items-center justify-around">
+<a class="flex flex-col items-center gap-1 text-white/40 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">dashboard</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white/40 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">history</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Historial</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1">biotech</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Laboratorio</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white/40 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Ajustes</span>
+</a>
+</div>
+</div>
+</body></html>

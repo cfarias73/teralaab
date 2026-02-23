@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Teralab - Nuevo Muestreo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                        "surface-dark": "#1c2a1d",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #141e15;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #2f7f33;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark/95 backdrop-blur-md p-4 border-b border-primary/10 justify-between">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center cursor-pointer hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 ml-4 uppercase">Nuevo Muestreo</h2>
+<div class="text-primary flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">info</span>
+</div>
+</header>
+<!-- Main Form Content -->
+<main class="flex-1 flex flex-col p-4 pb-32 gap-6 custom-scrollbar overflow-y-auto">
+<!-- Section: Location -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<h3 class="text-primary text-sm font-bold uppercase tracking-wider">Ubicación</h3>
+</div>
+<div class="bg-surface-dark/40 border border-primary/20 rounded-xl p-4 flex flex-col gap-4">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white gap-2 hover:bg-primary/90 transition-all active:scale-95 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-xl">my_location</span>
+<span class="font-bold text-sm">Obtener ubicación</span>
+</button>
+<div class="flex items-center justify-between px-1">
+<div class="flex flex-col">
+<span class="text-[10px] text-primary/60 font-bold uppercase">Coordenadas Actuales</span>
+<p class="text-slate-400 font-mono text-sm">Lat: -33.4542 / Lon: -70.6661</p>
+</div>
+<span class="material-symbols-outlined text-primary/40 text-lg">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Section: Date -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">calendar_today</span>
+<h3 class="text-primary text-sm font-bold uppercase tracking-wider">Fecha</h3>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary/60 text-lg">event</span>
+</div>
+<input class="block w-full pl-10 pr-4 py-3 bg-surface-dark border border-primary/30 rounded-lg text-white focus:ring-primary focus:border-primary appearance-none focus:outline-none transition-all" type="date" value="2023-10-27"/>
+</div>
+</section>
+<!-- Section: Depth -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">straighten</span>
+<h3 class="text-primary text-sm font-bold uppercase tracking-wider">Profundidad (cm)</h3>
+</div>
+<div class="relative group">
+<input class="block w-full px-4 py-3 bg-surface-dark border-2 border-primary/50 rounded-lg text-white placeholder:text-slate-600 focus:ring-primary focus:border-primary focus:outline-none font-bold text-lg transition-all" max="200" min="0" placeholder="Ej: 30" type="number"/>
+<div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
+<span class="text-primary font-bold text-sm">CM</span>
+</div>
+</div>
+<p class="text-xs text-slate-500 italic px-1">Se recomienda muestrear a una profundidad de entre 20cm y 40cm.</p>
+</section>
+<!-- Section: Crop -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">potted_plant</span>
+<h3 class="text-primary text-sm font-bold uppercase tracking-wider">Cultivo</h3>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary/60 text-lg">spa</span>
+</div>
+<select class="block w-full pl-10 pr-10 py-3 bg-surface-dark border border-primary/30 rounded-lg text-white focus:ring-primary focus:border-primary appearance-none focus:outline-none transition-all cursor-pointer">
+<option disabled="" selected="" value="">Seleccionar tipo de cultivo</option>
+<option value="maiz">Maíz (Zea mays)</option>
+<option value="trigo">Trigo (Triticum)</option>
+<option value="soya">Soya (Glycine max)</option>
+<option value="uva">Uva de Mesa</option>
+<option value="palto">Paltos (Hass)</option>
+<option value="otro">Otro / Multicultivo</option>
+</select>
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary/60">unfold_more</span>
+</div>
+</div>
+</section>
+<!-- Metadata Info Card -->
+<div class="mt-4 p-4 rounded-xl bg-primary/5 border border-primary/10 flex gap-4">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-primary uppercase">Muestra Técnica</span>
+<p class="text-xs text-slate-400 leading-relaxed">Los datos recolectados se enviarán a la red de Teralab para análisis fisicoquímico automatizado.</p>
+</div>
+</div>
+</main>
+<!-- Fixed Action Bar -->
+<footer class="fixed bottom-0 left-0 w-full p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-primary/20 z-50">
+<button class="flex w-full h-14 cursor-pointer items-center justify-center overflow-hidden rounded-xl bg-primary text-white gap-3 hover:bg-primary/90 transition-all shadow-xl shadow-primary/30 active:scale-95 group">
+<span class="text-base font-bold uppercase tracking-widest">Analizar suelo</span>
+<span class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">science</span>
+</button>
+<div class="mt-2 text-center">
+<span class="text-[10px] text-slate-500 uppercase font-medium tracking-tighter">Teralab Precision Systems v4.2</span>
+</div>
+</footer>
+</div>
+</body></html>

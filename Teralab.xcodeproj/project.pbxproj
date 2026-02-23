@@ -1,0 +1,522 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0290823A6F9A2EA364F3F28E /* PremiumResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5144C5DF855EDA26BEA7F22D /* PremiumResultView.swift */; };
+		0CCE5A9A069794153C1BFEF8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D207E0868C2CE5B9C5F9C4 /* ContentView.swift */; };
+		11FAE6A121EF32F97745C128 /* SpaceGrotesk-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1ECBAC6FD782D46F763D0AF3 /* SpaceGrotesk-Medium.ttf */; };
+		17A0DCFB203038CABE72A8E8 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FBD26B3D4F09EE47AB44B7A /* Services.swift */; };
+		17F62DF508AD968FD1CC725E /* TeralabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A7411B64C6BAA8ABA97291 /* TeralabApp.swift */; };
+		1839F2E5ADD2A16969F2A397 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F92611597515827C2ABD3C3 /* HistoryView.swift */; };
+		23E80232C7D99DAE2ABD6C93 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D77C536AEA03E21F5BE58E9 /* DesignSystem.swift */; };
+		25BBA61D3D9B662A8873F500 /* SplashScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11C20C86D2912639A1CB583 /* SplashScreen.swift */; };
+		2C52CF749CE24DECA66718E8 /* AnalysisViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 099AA0B26E8B81EB41D6949C /* AnalysisViewModel.swift */; };
+		38234ED4373644A7FAEA1ACB /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 0E56037854782B989147FDA2 /* RevenueCat */; };
+		48A9C285B826593122253F73 /* SpaceGrotesk-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4C92C24F86CC08988358E021 /* SpaceGrotesk-Light.ttf */; };
+		545312A90A20ADA648598330 /* SpaceGrotesk-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8EA928FB4D62B35AFD202868 /* SpaceGrotesk-Regular.ttf */; };
+		58A86D0B217B64BD9D40338C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A3CDAC56FFBA1ABC51915B /* SettingsView.swift */; };
+		58B3DB22D5B22F716B4A241A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF26D8AE209CFBCEDAB6A45 /* MainTabView.swift */; };
+		60BA086939AD8B3ABEACF127 /* AnalysisEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA0B133C6179E8CD57DCBBFB /* AnalysisEngine.swift */; };
+		6946C6B9872C9B73DED62CD7 /* ImageProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50FEC8F2A33E82C6280FE407 /* ImageProcessor.swift */; };
+		746ECF14ED7FDB915BFB0673 /* SampleFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A33E1ABA01C9032EBE389B /* SampleFormView.swift */; };
+		7552C579CBDD9456B5F752A3 /* PDFManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50B595E5FFC45FBAE5DF834 /* PDFManager.swift */; };
+		7F4DC7A22F4921C200944FC5 /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F4DC7A12F4921C200944FC5 /* GeminiService.swift */; };
+		8C3DD254729CDD89068A7127 /* ViewUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95859FB89845958C44CB671 /* ViewUtils.swift */; };
+		945DB86905992D227D7981E7 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BA0BFBC505283368F5FB59F /* OnboardingView.swift */; };
+		A9D5A4C09B7820BE970C74C9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F39F6754CC79968833BA451 /* Assets.xcassets */; };
+		BA28C9961FC27330652FD1FB /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A5521BD9F2600966F5EFC5 /* PaywallView.swift */; };
+		BF7B96A0136B521548688E23 /* SpaceGrotesk-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DAFB57037F0DC8D2129A4180 /* SpaceGrotesk-SemiBold.ttf */; };
+		C753EB324581C4A2A0FD13F8 /* SpaceGrotesk-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D5F9F6A83B2393D9D179C59 /* SpaceGrotesk-Bold.ttf */; };
+		CF41E7E25A3D2118251588C9 /* AnalysisFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7363BEAD01217C4EFF3599C5 /* AnalysisFlowView.swift */; };
+		D6F000EB3CCF2685E2BE1762 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA748AD05771F12BF1489B2A /* ImagePicker.swift */; };
+		DBF803A0533136C42C60FE1A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22C5750BBAE201C4A8B8A75 /* Models.swift */; };
+		DF5071CF46CC1FA443435E7C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50127FC6DB7DC55B6E6F2BE3 /* HomeView.swift */; };
+		E8842589413B8B08A3F779B5 /* ImageSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 649284969EFF541603A6A76F /* ImageSelectionView.swift */; };
+		FDEEA0D8B488A39B8B48E1C7 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80ECA001034619CD37A255A0 /* PurchaseManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		099AA0B26E8B81EB41D6949C /* AnalysisViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisViewModel.swift; sourceTree = "<group>"; };
+		0FBD26B3D4F09EE47AB44B7A /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		1ECBAC6FD782D46F763D0AF3 /* SpaceGrotesk-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Medium.ttf"; sourceTree = "<group>"; };
+		2D5F9F6A83B2393D9D179C59 /* SpaceGrotesk-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Bold.ttf"; sourceTree = "<group>"; };
+		2D77C536AEA03E21F5BE58E9 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		32A5521BD9F2600966F5EFC5 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		35D207E0868C2CE5B9C5F9C4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3F39F6754CC79968833BA451 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4BA0BFBC505283368F5FB59F /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		4C92C24F86CC08988358E021 /* SpaceGrotesk-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Light.ttf"; sourceTree = "<group>"; };
+		50127FC6DB7DC55B6E6F2BE3 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		50FEC8F2A33E82C6280FE407 /* ImageProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageProcessor.swift; sourceTree = "<group>"; };
+		5144C5DF855EDA26BEA7F22D /* PremiumResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumResultView.swift; sourceTree = "<group>"; };
+		649284969EFF541603A6A76F /* ImageSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageSelectionView.swift; sourceTree = "<group>"; };
+		7363BEAD01217C4EFF3599C5 /* AnalysisFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisFlowView.swift; sourceTree = "<group>"; };
+		7F4DC7A12F4921C200944FC5 /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		7F92611597515827C2ABD3C3 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		80ECA001034619CD37A255A0 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
+		8EA928FB4D62B35AFD202868 /* SpaceGrotesk-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-Regular.ttf"; sourceTree = "<group>"; };
+		9665416DA7AD1ECC5B888478 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AA748AD05771F12BF1489B2A /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		AAF26D8AE209CFBCEDAB6A45 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B3A7411B64C6BAA8ABA97291 /* TeralabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeralabApp.swift; sourceTree = "<group>"; };
+		C11C20C86D2912639A1CB583 /* SplashScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreen.swift; sourceTree = "<group>"; };
+		C95859FB89845958C44CB671 /* ViewUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewUtils.swift; sourceTree = "<group>"; };
+		D0A3CDAC56FFBA1ABC51915B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DAFB57037F0DC8D2129A4180 /* SpaceGrotesk-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SpaceGrotesk-SemiBold.ttf"; sourceTree = "<group>"; };
+		E50B595E5FFC45FBAE5DF834 /* PDFManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFManager.swift; sourceTree = "<group>"; };
+		EA0B133C6179E8CD57DCBBFB /* AnalysisEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisEngine.swift; sourceTree = "<group>"; };
+		F22C5750BBAE201C4A8B8A75 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		F4A33E1ABA01C9032EBE389B /* SampleFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleFormView.swift; sourceTree = "<group>"; };
+		F9827536D2CF4C7E0FA7CDC9 /* Teralab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Teralab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		09F30C6ABAF9BB5268D10781 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38234ED4373644A7FAEA1ACB /* RevenueCat in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02F95E4FC9EC5612FAABA930 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				F22C5750BBAE201C4A8B8A75 /* Models.swift */,
+			);
+			name = Model;
+			path = Teralab/Model;
+			sourceTree = "<group>";
+		};
+		12628C92A595338169A01CEE = {
+			isa = PBXGroup;
+			children = (
+				183E9F15FD2FD0C2E9591DEA /* App */,
+				548303B7C51AD7A6A4DBFEA5 /* Core */,
+				02F95E4FC9EC5612FAABA930 /* Model */,
+				98767A63DFABA3B4D70E662B /* Resources */,
+				399B7CAF13AFFBA5B1CB7044 /* Service */,
+				EC67A70073200E0B6DD8ABAE /* Utils */,
+				E87ACE8729EB2D1CD9721759 /* View */,
+				BCA22405CAE7D8B69BB39B93 /* ViewModel */,
+				3E9E78E780CDF902618BE49C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		183E9F15FD2FD0C2E9591DEA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B3A7411B64C6BAA8ABA97291 /* TeralabApp.swift */,
+			);
+			name = App;
+			path = Teralab/App;
+			sourceTree = "<group>";
+		};
+		399B7CAF13AFFBA5B1CB7044 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				7F4DC7A12F4921C200944FC5 /* GeminiService.swift */,
+				50FEC8F2A33E82C6280FE407 /* ImageProcessor.swift */,
+				80ECA001034619CD37A255A0 /* PurchaseManager.swift */,
+				0FBD26B3D4F09EE47AB44B7A /* Services.swift */,
+			);
+			name = Service;
+			path = Teralab/Service;
+			sourceTree = "<group>";
+		};
+		3E9E78E780CDF902618BE49C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F9827536D2CF4C7E0FA7CDC9 /* Teralab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		548303B7C51AD7A6A4DBFEA5 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EA0B133C6179E8CD57DCBBFB /* AnalysisEngine.swift */,
+			);
+			name = Core;
+			path = Teralab/Core;
+			sourceTree = "<group>";
+		};
+		72DC9B9C59A4CF277F937002 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				2D5F9F6A83B2393D9D179C59 /* SpaceGrotesk-Bold.ttf */,
+				4C92C24F86CC08988358E021 /* SpaceGrotesk-Light.ttf */,
+				1ECBAC6FD782D46F763D0AF3 /* SpaceGrotesk-Medium.ttf */,
+				8EA928FB4D62B35AFD202868 /* SpaceGrotesk-Regular.ttf */,
+				DAFB57037F0DC8D2129A4180 /* SpaceGrotesk-SemiBold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		98767A63DFABA3B4D70E662B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3F39F6754CC79968833BA451 /* Assets.xcassets */,
+				9665416DA7AD1ECC5B888478 /* Info.plist */,
+				72DC9B9C59A4CF277F937002 /* Fonts */,
+			);
+			name = Resources;
+			path = Teralab/Resources;
+			sourceTree = "<group>";
+		};
+		BCA22405CAE7D8B69BB39B93 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				099AA0B26E8B81EB41D6949C /* AnalysisViewModel.swift */,
+			);
+			name = ViewModel;
+			path = Teralab/ViewModel;
+			sourceTree = "<group>";
+		};
+		E87ACE8729EB2D1CD9721759 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				7363BEAD01217C4EFF3599C5 /* AnalysisFlowView.swift */,
+				35D207E0868C2CE5B9C5F9C4 /* ContentView.swift */,
+				7F92611597515827C2ABD3C3 /* HistoryView.swift */,
+				50127FC6DB7DC55B6E6F2BE3 /* HomeView.swift */,
+				649284969EFF541603A6A76F /* ImageSelectionView.swift */,
+				AAF26D8AE209CFBCEDAB6A45 /* MainTabView.swift */,
+				4BA0BFBC505283368F5FB59F /* OnboardingView.swift */,
+				32A5521BD9F2600966F5EFC5 /* PaywallView.swift */,
+				5144C5DF855EDA26BEA7F22D /* PremiumResultView.swift */,
+				F4A33E1ABA01C9032EBE389B /* SampleFormView.swift */,
+				D0A3CDAC56FFBA1ABC51915B /* SettingsView.swift */,
+				C11C20C86D2912639A1CB583 /* SplashScreen.swift */,
+			);
+			name = View;
+			path = Teralab/View;
+			sourceTree = "<group>";
+		};
+		EC67A70073200E0B6DD8ABAE /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				2D77C536AEA03E21F5BE58E9 /* DesignSystem.swift */,
+				AA748AD05771F12BF1489B2A /* ImagePicker.swift */,
+				E50B595E5FFC45FBAE5DF834 /* PDFManager.swift */,
+				C95859FB89845958C44CB671 /* ViewUtils.swift */,
+			);
+			name = Utils;
+			path = Teralab/Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A0BB4CF191EE8DD289D1BBC /* Teralab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7B3636882B7FB9CDADC46FCD /* Build configuration list for PBXNativeTarget "Teralab" */;
+			buildPhases = (
+				4809676240844D5C670D5DEA /* Sources */,
+				06EBA65D97B56624020DEB4B /* Resources */,
+				09F30C6ABAF9BB5268D10781 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Teralab;
+			packageProductDependencies = (
+				0E56037854782B989147FDA2 /* RevenueCat */,
+			);
+			productName = Teralab;
+			productReference = F9827536D2CF4C7E0FA7CDC9 /* Teralab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C3806B6D30039FD3F62683DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 48C620E0FF8F63547326DB55 /* Build configuration list for PBXProject "Teralab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 12628C92A595338169A01CEE;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				771BC60E9AE950C5D1571A03 /* XCRemoteSwiftPackageReference "purchases-ios" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A0BB4CF191EE8DD289D1BBC /* Teralab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		06EBA65D97B56624020DEB4B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9D5A4C09B7820BE970C74C9 /* Assets.xcassets in Resources */,
+				C753EB324581C4A2A0FD13F8 /* SpaceGrotesk-Bold.ttf in Resources */,
+				48A9C285B826593122253F73 /* SpaceGrotesk-Light.ttf in Resources */,
+				11FAE6A121EF32F97745C128 /* SpaceGrotesk-Medium.ttf in Resources */,
+				545312A90A20ADA648598330 /* SpaceGrotesk-Regular.ttf in Resources */,
+				BF7B96A0136B521548688E23 /* SpaceGrotesk-SemiBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4809676240844D5C670D5DEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60BA086939AD8B3ABEACF127 /* AnalysisEngine.swift in Sources */,
+				CF41E7E25A3D2118251588C9 /* AnalysisFlowView.swift in Sources */,
+				2C52CF749CE24DECA66718E8 /* AnalysisViewModel.swift in Sources */,
+				0CCE5A9A069794153C1BFEF8 /* ContentView.swift in Sources */,
+				23E80232C7D99DAE2ABD6C93 /* DesignSystem.swift in Sources */,
+				1839F2E5ADD2A16969F2A397 /* HistoryView.swift in Sources */,
+				DF5071CF46CC1FA443435E7C /* HomeView.swift in Sources */,
+				D6F000EB3CCF2685E2BE1762 /* ImagePicker.swift in Sources */,
+				6946C6B9872C9B73DED62CD7 /* ImageProcessor.swift in Sources */,
+				E8842589413B8B08A3F779B5 /* ImageSelectionView.swift in Sources */,
+				58B3DB22D5B22F716B4A241A /* MainTabView.swift in Sources */,
+				DBF803A0533136C42C60FE1A /* Models.swift in Sources */,
+				945DB86905992D227D7981E7 /* OnboardingView.swift in Sources */,
+				7552C579CBDD9456B5F752A3 /* PDFManager.swift in Sources */,
+				BA28C9961FC27330652FD1FB /* PaywallView.swift in Sources */,
+				0290823A6F9A2EA364F3F28E /* PremiumResultView.swift in Sources */,
+				7F4DC7A22F4921C200944FC5 /* GeminiService.swift in Sources */,
+				FDEEA0D8B488A39B8B48E1C7 /* PurchaseManager.swift in Sources */,
+				746ECF14ED7FDB915BFB0673 /* SampleFormView.swift in Sources */,
+				17A0DCFB203038CABE72A8E8 /* Services.swift in Sources */,
+				58A86D0B217B64BD9D40338C /* SettingsView.swift in Sources */,
+				25BBA61D3D9B662A8873F500 /* SplashScreen.swift in Sources */,
+				17F62DF508AD968FD1CC725E /* TeralabApp.swift in Sources */,
+				8C3DD254729CDD89068A7127 /* ViewUtils.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4443864C582B65F9AEB01242 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		47CEB50CA2EE94D6F94D5FC7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5CF3858CDD1EDB63123D1CB8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = CW8D4B8VVD;
+				INFOPLIST_FILE = Teralab/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.teralab.Teralab;
+				PRODUCT_NAME = Teralab;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8720A9DD1F20ED221250BB51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = CW8D4B8VVD;
+				INFOPLIST_FILE = Teralab/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.teralab.Teralab;
+				PRODUCT_NAME = Teralab;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		48C620E0FF8F63547326DB55 /* Build configuration list for PBXProject "Teralab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47CEB50CA2EE94D6F94D5FC7 /* Debug */,
+				4443864C582B65F9AEB01242 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7B3636882B7FB9CDADC46FCD /* Build configuration list for PBXNativeTarget "Teralab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8720A9DD1F20ED221250BB51 /* Debug */,
+				5CF3858CDD1EDB63123D1CB8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		771BC60E9AE950C5D1571A03 /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0E56037854782B989147FDA2 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 771BC60E9AE950C5D1571A03 /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C3806B6D30039FD3F62683DB /* Project object */;
+}
